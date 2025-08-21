@@ -1,35 +1,4 @@
-Machine Test: Order Management API
-
-Objective
-Build a simple Order Management API using Django + Django REST Framework with role-based authentication.
-
-Requirements
-- Implement models for Users, Products, Orders, and OrderItems.
-- There should be two types of users:
-  - Admin: can manage customers, products, and orders.
-  - Customer: can register, log in, and place/view their own orders.
-- Customers should be able to register and authenticate without using the Django admin panel.
-- Admins should be able to create and manage products.
-- Orders must be created in a nested style:
-  - A customer submits multiple products with quantities in a single order request.
-  - Each OrderItem should store the product and quantity.
-- The system must return a total amount when retrieving order details.
-- Customers should only see their own orders.
-- Admins should be able to view and update all orders.
-- Do not use Django Admin Panel — everything must be implemented via APIs.
-- Authentication: DRF JWT-based authentication must be used.
-
-Deliverables
-- Models, migrations, serializers, views, and urls.
-- Proper permissions and role-based access control.
-- A README with setup instructions and basic usage guide.
-
-Evaluation
-- Correct model relationships.
-- REST API structure and clarity.
-- Role-based authentication and permission handling.
-- Correct implementation of business logic (e.g., nested order creation, storing item price, calculating totals).
-- Code readability, structure, and documentation.
+Order Management API
 
 Setup Instructions
 1. Clone the repository:
@@ -49,7 +18,7 @@ Setup Instructions
    python manage.py migrate
 
 5. Create a superuser:
-   python manage.py createsuperuser
+   python manage.py createsuperuser ( For admin role )
 
 6. Start the development server:
    python manage.py runserver
